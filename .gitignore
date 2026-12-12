@@ -1,0 +1,35 @@
+# Python / Jupyter
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.ipynb_checkpoints/
+.virtual_documents/
+
+# Environments & Secrets
+.venv/
+venv/
+env/
+.env
+.env.*
+!.env.example
+
+# Model weights & large binary artifacts
+*.safetensors
+*.bin
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.gguf
+*.tar.gz
+*.zip
+
+# Logs & OS
+logs/
+*.log
+.DS_Store
+Thumbs.db
